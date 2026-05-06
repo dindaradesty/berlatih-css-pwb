@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Sign Up</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        background: #dad7cd;
+        font-family: "Poppins", sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 40px;
+      }
+
+      form {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        width: 100%;
+        max-width: 500px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      }
+
+      h3 {
+        color: #344e41;
+        margin-bottom: 5px;
+        text-align: center;
+      }
+
+      h4 {
+        color: #588157;
+        margin-bottom: 20px;
+        text-align: center;
+      }
+
+      input {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 15px;
+        border-radius: 8px;
+        border: 1px solid #a3b18a;
+      }
+
+      input[type="radio"] {
+        width: auto;
+      }
+
+      input[type="checkbox"] {
+        width: auto;
+      }
+
+      select {
+        width: 100%;
+        padding: 8px;
+        border-radius: 8px;
+        margin-bottom: 15px;
+      }
+
+      textarea {
+        width: 100%;
+        border-radius: 8px;
+        padding: 8px;
+        margin-bottom: 15px;
+      }
+
+      input[type="submit"] {
+        background: #588157;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>Buat Account Baru</h3>
+    <h4>Sign Up Form</h4>
+    <form action="welcome.html" method="GET">
+      First Name: <br /><br />
+      <input type="text" name="firstname" /><br /><br />
+
+      Last Name: <br /><br />
+      <input type="text" name="lastname" /><br /><br />
+
+      Gender: <br /><br />
+      <input type="radio" id="male" name="gender" value="Male" />
+      <label for="male">Male</label><br />
+
+      <input type="radio" id="female" name="gender" value="Female" />
+      <label for="female">Female</label><br /><br />
+
+      Nationality: <br /><br />
+      <select name="nationality">
+        <option value="Indonesia">Indonesia</option>
+        <option value="Inggris">Inggris</option>
+        <option value="Amerika">Amerika</option>
+      </select>
+      <br /><br />
+
+      Language Spoken: <br /><br />
+      <input type="checkbox" name="language" value="Indonesia" /> Bahasa
+      Indonesia<br />
+      <input type="checkbox" name="language" value="English" /> English<br />
+      <input type="checkbox" name="language" value="Other" /> Other<br /><br />
+
+      Bio: <br /><br />
+      <textarea rows="10" cols="30" name="bio"></textarea><br /><br />
+
+      <input type="submit" value="Sign Up" />
+    </form>
+  </body>
+</html>
